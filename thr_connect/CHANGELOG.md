@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.2.0
+- Saúde do Home Assistant para a THR: versões, atualizações disponíveis, disco e backups (nada de dados pessoais).
+- Opção **Permitir que a THR atualize o Home Assistant** (desligada por padrão): atualização com backup antes.
+- Opção **Backup na THR** (desligada por padrão): backup diário completo, criptografado com a sua chave; a THR guarda os 3 últimos.
+- A ativação pode ser repetida com segurança se a resposta do servidor se perder.
+
+## 0.1.0
+- Primeira versão de teste: ativação por código, túnel WireGuard até o servidor THR e acesso remoto ao Home Assistant.

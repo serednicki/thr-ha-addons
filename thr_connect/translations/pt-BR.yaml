@@ -1,0 +1,10 @@
+configuration:
+  codigo_ativacao:
+    name: Código de ativação
+    description: Código que a THR enviou para você (vale uma vez só). Depois de ativado, o campo pode ficar vazio.
+  permitir_atualizacao_thr:
+    name: Permitir que a THR atualize o Home Assistant
+    description: A equipe THR pode atualizar o Home Assistant, o sistema e os complementos (sempre com backup antes). Desligado, a THR só vê as versões.
+  backup_na_thr:
+    name: Backup na THR
+    description: Um backup completo por dia, criptografado aqui com a sua chave, guardado no servidor da THR (os 3 últimos).

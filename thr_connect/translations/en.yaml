@@ -1,0 +1,10 @@
+configuration:
+  codigo_ativacao:
+    name: Activation code
+    description: One-time code sent by THR. After activation this field can be left empty.
+  permitir_atualizacao_thr:
+    name: Allow THR to update Home Assistant
+    description: THR staff may update Home Assistant, the OS and add-ons (always with a backup first). When off, THR only sees the versions.
+  backup_na_thr:
+    name: Backup at THR
+    description: One full backup per day, encrypted here with your key, stored on THR's server (last 3 kept).

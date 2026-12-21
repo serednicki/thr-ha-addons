@@ -1,0 +1,26 @@
+name: THR Connect
+version: "0.2.0"
+slug: thr_connect
+description: Acesso remoto ao seu Home Assistant pela THR, sem abrir portas no roteador.
+url: https://github.com/serednicki/thr-ha-addons/tree/main/thr_connect
+arch:
+  - aarch64
+  - amd64
+image: "ghcr.io/serednicki/{arch}-thr-connect"
+stage: experimental
+init: false
+startup: services
+boot: auto
+# Sem privilégios de rede: o WireGuard roda dentro do próprio programa (netstack), sem NET_ADMIN e sem /dev/net/tun.
+# Supervisor (manager): para mostrar à THR as versões e o disco, e só com as opções abaixo ligadas
+# atualizar o Home Assistant e mandar backups criptografados.
+hassio_api: true
+hassio_role: manager
+options:
+  codigo_ativacao: ""
+  permitir_atualizacao_thr: false
+  backup_na_thr: false
+schema:
+  codigo_ativacao: str?
+  permitir_atualizacao_thr: bool
+  backup_na_thr: bool
