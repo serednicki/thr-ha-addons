@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+- A THR passa a ver também as atualizações do **Marketplace** (HACS), de integrações e de firmware, iguais às da tela Atualizações do Home Assistant, e pode instalá-las (com backup antes, quando o item permite).
+- O Registro mostra cada item enquanto atualiza.
+
 ## 0.2.0
 - Saúde do Home Assistant para a THR: versões, atualizações disponíveis, disco e backups (nada de dados pessoais).
 - Opção **Permitir que a THR atualize o Home Assistant** (desligada por padrão): atualização com backup antes.

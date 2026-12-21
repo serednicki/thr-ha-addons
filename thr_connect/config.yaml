@@ -1,5 +1,5 @@
 name: THR Connect
-version: "0.2.0"
+version: "0.2.1"
 slug: thr_connect
 description: Acesso remoto ao seu Home Assistant pela THR, sem abrir portas no roteador.
 url: https://github.com/serednicki/thr-ha-addons/tree/main/thr_connect
@@ -16,6 +16,8 @@ boot: auto
 # atualizar o Home Assistant e mandar backups criptografados.
 hassio_api: true
 hassio_role: manager
+# API do Home Assistant: para ver e instalar as atualizações do Marketplace (HACS) e de firmware (entidades update.*)
+homeassistant_api: true
 options:
   codigo_ativacao: ""
   permitir_atualizacao_thr: false
