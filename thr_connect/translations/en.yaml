@@ -1,7 +1,7 @@
 configuration:
   codigo_ativacao:
     name: Activation code
-    description: One-time code sent by THR. After activation this field can be left empty.
+    description: One-time activation or restore code sent by THR. It is cleared automatically after use.
   permitir_atualizacao_thr:
     name: Allow THR to update Home Assistant
     description: THR staff may update Home Assistant, the OS and add-ons (always with a backup first). When off, THR only sees the versions.

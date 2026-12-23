@@ -19,6 +19,10 @@ Na aba **Configuração** há duas opções, **desligadas por padrão**:
 
 A chave dos backups aparece uma vez na aba **Registro** quando é criada: guarde em lugar seguro. A THR guarda uma cópia protegida para poder restaurar por você.
 
+## Restaurar num aparelho novo
+
+Se o aparelho estragar, a THR instala o Home Assistant num aparelho novo, instala este complemento e cola um **código de restauração** em **Código de ativação**. O complemento baixa o último backup da THR, confere e restaura. O Home Assistant volta como era, com os seus usuários e o acesso remoto. O código vale uma vez só e por poucas horas.
+
 O complemento manda para a THR só versões, espaço em disco e a lista de backups, nunca os dados da sua casa.
 
 ## Segurança
