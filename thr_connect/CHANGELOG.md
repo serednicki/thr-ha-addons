@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.2
+- Segurança: o add-on só aceita pedidos de atualização de add-on com um nome válido. Um pedido fora do formato é recusado e não chega ao Supervisor.
+
 ## 0.2.1
 - A THR passa a ver também as atualizações do **Marketplace** (HACS), de integrações e de firmware, iguais às da tela Atualizações do Home Assistant, e pode instalá-las (com backup antes, quando o item permite).
 - O Registro mostra cada item enquanto atualiza.
